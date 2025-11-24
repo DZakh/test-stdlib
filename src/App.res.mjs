@@ -3,12 +3,11 @@
 import * as React from "react";
 import * as MainLayout from "./layouts/MainLayout.res.mjs";
 import * as Router from "next/router";
-import * as Stdlib_BigInt from "@rescript/runtime/lib/es6/Stdlib_BigInt.js";
 import * as JsxRuntime from "react/jsx-runtime";
 
 console.log("Hello, world!");
 
-console.log(Stdlib_BigInt.fromString("foo"));
+console.log(Date.now());
 
 function $$default(props) {
   let router = Router.useRouter();

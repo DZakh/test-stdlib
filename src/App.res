@@ -9,7 +9,7 @@ module PageComponent = {
 }
 
 Console.log("Hello, world!")
-Console.log("foo"->BigInt.fromString)
+Console.log(Date.now())
 
 type props = {
   @as("Component")
